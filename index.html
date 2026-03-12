@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeRealty - Your Dream Home Awaits</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-text">PrimeRealty</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="listings.html">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="feedback.html">Feedback</a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <a class="nav-link" href="login.html">Login</a>
+                    <a class="btn btn-primary ms-2" href="contact.html">Contact Agent</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="hero-title">Find Your Dream Home Today</h1>
+                        <p class="hero-subtitle">Discover premium properties with our expert real estate team</p>
+                        
+                        <!-- Search Bar -->
+                        <div class="search-container">
+                            <div class="row g-2">
+                                <div class="col-md-3">
+                                    <select class="form-select">
+                                        <option>Buy</option>
+                                        <option>Rent</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <input type="text" class="form-control" placeholder="Location">
+                                </div>
+                                <div class="col-md-2">
+                                    <select class="form-select">
+                                        <option>Any Price</option>
+                                        <option>$0 - $500k</option>
+                                        <option>$500k - $1M</option>
+                                        <option>$1M+</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-2">
+                                    <select class="form-select">
+                                        <option>Bedrooms</option>
+                                        <option>1+</option>
+                                        <option>2+</option>
+                                        <option>3+</option>
+                                        <option>4+</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-2">
+                                    <button class="btn btn-success w-100">
+                                        <i class="fas fa-search"></i> Search
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Featured Properties</h2>
+                <p class="section-subtitle">Discover our hand-picked premium listings</p>
+            </div>
+            <div class="row" id="featured-properties">
+                <!-- Properties will be loaded by JavaScript -->
+            </div>
+            <div class="text-center mt-4">
+                <a href="listings.html" class="btn btn-outline-primary">View All Properties</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Why Choose PrimeRealty</h2>
+                <p class="section-subtitle">Your trusted partner in real estate</p>
+            </div>
+            <div class="row">
+                <div class="col-md-3 text-center mb-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Verified Listings</h4>
+                    <p>All properties are thoroughly verified and authenticated</p>
+                </div>
+                <div class="col-md-3 text-center mb-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>Expert Agents</h4>
+                    <p>Work with experienced professionals who know the market</p>
+                </div>
+                <div class="col-md-3 text-center mb-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4>24/7 Support</h4>
+                    <p>Round-the-clock assistance for all your real estate needs</p>
+                </div>
+                <div class="col-md-3 text-center mb-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h4>Market Insights</h4>
+                    <p>Access to comprehensive market data and trends</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Snapshot -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">About PrimeRealty</h2>
+                    <p class="text-muted">With over 15 years of experience in the real estate market, PrimeRealty has helped thousands of families find their perfect homes. Our team of dedicated professionals combines local market knowledge with cutting-edge technology to deliver exceptional results.</p>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check text-success me-2"></i> 15+ Years Experience</li>
+                        <li><i class="fas fa-check text-success me-2"></i> 5000+ Happy Clients</li>
+                        <li><i class="fas fa-check text-success me-2"></i> Award-Winning Service</li>
+                    </ul>
+                    <a href="about.html" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.pexels.com/photos/3184416/pexels-photo-3184416.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid rounded" alt="Real Estate Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Client Testimonials</h2>
+                <p class="section-subtitle">What our clients say about us</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"PrimeRealty made our home buying process incredibly smooth. Their team was professional and always available to answer our questions."</p>
+                        <div class="client-info">
+                            <strong>Sarah Johnson</strong>
+                            <small class="text-muted">Homeowner</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Excellent service and expertise. They helped us sell our property quickly and at a great price. Highly recommended!"</p>
+                        <div class="client-info">
+                            <strong>Michael Chen</strong>
+                            <small class="text-muted">Property Seller</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The best real estate agency in the city. Their market knowledge and negotiation skills are unmatched."</p>
+                        <div class="client-info">
+                            <strong>Emma Davis</strong>
+                            <small class="text-muted">Investor</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-5 newsletter-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="text-white">Stay Updated with Market Trends</h3>
+                    <p class="text-white-50">Get the latest property listings and market insights delivered to your inbox.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="newsletter-form">
+                        <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                            <button class="btn btn-success">Subscribe</button>
+                        </div>
+                    </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-white mb-3">PrimeRealty</h5>
+                    <p class="text-white-50">Your trusted partner in finding the perfect home. We make real estate dreams come true.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6 class="text-white mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="listings.html" class="text-white-50">Properties</a></li>
+                        <li><a href="about.html" class="text-white-50">About</a></li>
+                        <li><a href="contact.html" class="text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6 class="text-white mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50">Buy Property</a></li>
+                        <li><a href="#" class="text-white-50">Sell Property</a></li>
+                        <li><a href="#" class="text-white-50">Rent Property</a></li>
+                        <li><a href="#" class="text-white-50">Property Management</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6 class="text-white mb-3">Contact Info</h6>
+                    <p class="text-white-50"><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</p>
+                    <p class="text-white-50"><i class="fas fa-envelope me-2"></i> info@primerealty.com</p>
+                    <p class="text-white-50"><i class="fas fa-map-marker-alt me-2"></i> 123 Main Street, City, State 12345</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="text-white-50 mb-0">&copy; 2025 PrimeRealty. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
